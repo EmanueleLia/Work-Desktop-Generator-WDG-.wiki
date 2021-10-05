@@ -15,4 +15,13 @@ The idea is to provide the tool with the following input information:
 
 ## Input ways
 
-The application may ask the user if the Input parameters needs to be inserted from the tool or from a configuration file.
+The application may ask the user if the Input parameters needs to be inserted from the tool or from a configuration file, e.g. the compiler shall shows:
+
+**Do you want to define your team? (press y/n)**
+
+If the user presses "y", then the application shall request the previous questions, one by one (the entry details will be discussed in the next chapters). On the other hand, if the user refuses the first question, then the application shall request to insert the path of the configuration file, for instance:
+
+**Please enter the configuration file path: **
+
+### Manual Input
+
