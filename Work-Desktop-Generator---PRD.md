@@ -27,10 +27,10 @@ If the user presses "y", then the application shall request the previous questio
 
 On the other hand, if the user refuses the first question, then the application shall proceed to read the default configuration file, the system then shows the parameters and ask to confirm them or not, for instance:
 
-**_The configuration file shows the following data:_**\n
-**Team members** = 1;\n
-**1° Teammate** = Emanuele Lia;\n
-**Presence Percentage** = 30%.
+**_The configuration file shows the following data:
+Team members = 1;
+1° Teammate = Emanuele Lia;
+Presence Percentage = 30%._**
 
 Once the path is inserted the application generates the list of persons as well.
 
