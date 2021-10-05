@@ -29,7 +29,7 @@ On the other hand, if the user refuses the first question, then the application 
 
 ![](https://i.ibb.co/09X1nJ6/Immagine-2021-10-05-190216.jpg)
 
-Once the path is inserted the application generates the list of persons as well.
+If the user presses yes, then the system shall present the overall week desktop assignment, otherwise the user is automatically redirected to the Manual input questions (see the following chapter).
 
 ### Manual Input
 
@@ -46,4 +46,11 @@ If no errors are present during the input typing, at the end of the last inserti
 
 ### External source Input (Config file)
 
-If the user answers no at the first question, the system shall require to enter a specific path 
+If the user answers no at the first question, the system automatically read a _WorkDesktop.conf_ file that shall be stored in the same folder of the exe file of the application itself. This configuration file shall contains 3 parameters:
+1. Team Members;
+2. Teammate names;
+3. Presence Percentage.
+
+An example of the file content is shown below:
+![](https://i.ibb.co/wgjk63F/Immagine-2021-10-05-191428.jpg)
+
