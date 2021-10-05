@@ -35,6 +35,11 @@ Once the path is inserted the application generates the list of persons as well.
 
 As seen in the previous paragraphs/chapter, during the initialization of the tool, the user shall be able to see the first question from the tool. The manual input requires a positive answer to the machine. After this step the tool can request one by one all the other info:
 * **_How many people does your team make up? (type an integer number)_**
-This first question is essential in order to define an array size that contains all the first/last names of each member, but mostly, it'll be fundamental in oder to allow the Work Desktop Generator to calculate the output according to the last question, the max percentage of presence;
+This first question is essential in order to define an array size that contains all the first/last names of each member, but mostly, it'll be fundamental in oder to allow the Work Desktop Generator to calculate the output according to the last question, the max percentage of presence.
+Let's call _n_ the integer number that is entered as input from the user;
 * **_What's the first name and last name of the 1st team member?_**
-Once the user answered the previous question, then the system will require the first/last name of each team member, starting from the 1st to the last. The Last member is defined according to the size of the array previously defined.
+Once the user answered the previous question, then the system will require the first/last name of each team member, starting from the 1st to the last. The Last member is defined according to the size of the array previously defined. So, the question will be repeated _n_ times by changing the string "1st" to "n-th" (there should be defined the english rules for st, nd, rd and th);
+* **_What's the maximum perccentage of presence in office? (type an integer number from 0 to 100)_** 
+At the end of the last _n_-th first/last name insertion into the system the application shall request the last question to the user. The number shall be integer and between 0 and 100 since it represents the percentage of presence in the office.
+
+If no errors are present during the input typing, at the end of the last insertion the Work Desktop Generator shall shows the list of random person per each day of an entire week.
