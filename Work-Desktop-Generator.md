@@ -6,7 +6,7 @@ Work Desktop Generator is a tool that helps teams with office restrictions to ea
 
 The application shall be user-fiendly, the user enters few information as input and the application provide the expected result.
 
-* Input parameters
+# Input parameters
 
 The idea is to provide the tool with the following input information:
 1. The number of team members;
