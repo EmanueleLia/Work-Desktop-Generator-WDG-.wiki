@@ -27,7 +27,7 @@ If the user presses "y", then the application shall request the previous questio
 
 On the other hand, if the user refuses the first question, then the application shall proceed to read the default configuration file, the system then shows the parameters and ask to confirm them or not, for instance:
 
-![](https://i.ibb.co/vjYYgLW/Immagine-2021-10-05-185736.jpg)
+![](https://i.ibb.co/09X1nJ6/Immagine-2021-10-05-190216.jpg)
 
 Once the path is inserted the application generates the list of persons as well.
 
