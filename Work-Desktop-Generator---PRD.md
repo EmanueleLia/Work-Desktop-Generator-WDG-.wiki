@@ -63,3 +63,7 @@ The first parameter define the dimention of the array that'll contains all the t
 
 Once the input entries are correctly stored, the WDG is able to calculate the random assignee of each team mate, set it in a week template by respecting the presence percentage. Let's get a simple example by using the following configuration file:
 
+![](https://i.ibb.co/1zMFpBh/Immagine-2021-10-05-193425.jpg)
+
+Once the data is correctly set, the expected output for this entry could be the following one:
+
