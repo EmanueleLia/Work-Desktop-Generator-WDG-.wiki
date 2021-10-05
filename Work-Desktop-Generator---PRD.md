@@ -67,3 +67,9 @@ Once the input entries are correctly stored, the WDG is able to calculate the ra
 
 Once the data is correctly set, the expected output for this entry could be the following one:
 
+![](https://i.ibb.co/rQ2qnrs/Immagine-2021-10-05-194025.jpg)
+
+The simple rules to be followed are:
+* The same person shall not be repeated more than 1 time per week;
+* In case the team members is small, a team member can be repeated but his related coworker/coworkers shall different per each repetition;
+
