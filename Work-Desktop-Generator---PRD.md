@@ -55,3 +55,6 @@ An example of the file content is shown below:
 
 ![](https://i.ibb.co/wgjk63F/Immagine-2021-10-05-191428.jpg)
 
+The first parameter define the dimention of the array that'll contains all the teammate names. If we look at the previous configuration file, the paramenters from _team_mate5_ to _team_mate10_ will be avoided even if they were not empty. As per default value the configuration file shall contains the following parameters:
+
+![](https://i.ibb.co/cxN4pXh/Immagine-2021-10-05-192204.jpg)
