@@ -52,5 +52,6 @@ If the user answers no at the first question, the system automatically read a _W
 3. Presence Percentage.
 
 An example of the file content is shown below:
+
 ![](https://i.ibb.co/wgjk63F/Immagine-2021-10-05-191428.jpg)
 
