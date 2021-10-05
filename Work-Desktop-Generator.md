@@ -17,11 +17,15 @@ The idea is to provide the tool with the following input information:
 
 The application may ask the user if the Input parameters needs to be inserted from the tool or from a configuration file, e.g. the compiler shall shows:
 
-**Do you want to define your team? (press y/n)**
+**_Do you want to define your team? (press y/n)_**
 
-If the user presses "y", then the application shall request the previous questions, one by one (the entry details will be discussed in the next chapters). On the other hand, if the user refuses the first question, then the application shall request to insert the path of the configuration file, for instance:
+If the user presses "y", then the application shall request the previous questions, one by one (the entry details will be discussed in the next chapters), at the end of this procedure, the Work Desktop Generator shall generate the list of persons defined in a whole working week. 
 
-**Please enter the configuration file path:**
+On the other hand, if the user refuses the first question, then the application shall request to insert the path of the configuration file, for instance:
+
+**_Please enter the configuration file path:_**
+
+Once the path is inserted the application generates the list of persons as well.
 
 ### Manual Input
 
