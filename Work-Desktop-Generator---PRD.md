@@ -25,9 +25,12 @@ The application may ask the user if the Input parameters needs to be inserted fr
 
 If the user presses "y", then the application shall request the previous questions, one by one (the entry details will be discussed in the next chapters), at the end of this procedure, the Work Desktop Generator shall generate the list of persons defined in a whole working week. 
 
-On the other hand, if the user refuses the first question, then the application shall request to insert the path of the configuration file, for instance:
+On the other hand, if the user refuses the first question, then the application shall proceed to read the default configuration file, the system then shows the parameters and ask to confirm them or not, for instance:
 
-**_Please enter the configuration file path:_**
+**_The configuration file shows the following data:_**
+**Team members** = 1;
+**1° Teammate** = Emanuele Lia;
+**Presence Percentage** = 30%.
 
 Once the path is inserted the application generates the list of persons as well.
 
@@ -43,3 +46,7 @@ Once the user answered the previous question, then the system will require the f
 At the end of the last _n_-th first/last name insertion into the system the application shall request the last question to the user. The number shall be integer and between 0 and 100 since it represents the percentage of presence in the office.
 
 If no errors are present during the input typing, at the end of the last insertion the Work Desktop Generator shall shows the list of random person per each day of an entire week.
+
+### External source Input (Config file)
+
+If the user answers no at the first question, the system shall require to enter a specific path 
