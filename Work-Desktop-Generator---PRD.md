@@ -72,4 +72,7 @@ Once the data is correctly set, the expected output for this entry could be the 
 The simple rules to be followed are:
 * The same person shall not be repeated more than 1 time per week;
 * In case the team members is small, a team member can be repeated but his related coworker/coworkers shall different per each repetition;
+* If the team members is huge and not all the team mate can be present in the week list, their name shall be highlighted at the end of the WDG calculator:
+
+![](https://i.ibb.co/sHjX3Zn/Immagine-2021-10-05-194959.jpg)
 
